@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Pantalla de carga del sistema (Android 12+): en lugar del icono de la
+        app muestra el camión animado del panel sobre el fondo crema.
+    -->
+    <style name="Theme.Rsu_app" parent="Base.Theme.Rsu_app">
+        <item name="android:windowSplashScreenBackground">@color/cream_100</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_truck</item>
+        <item name="android:windowSplashScreenAnimationDuration">1000</item>
+    </style>
+</resources>

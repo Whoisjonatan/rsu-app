@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Camión recolector del panel web (resources/views/components/garbage-truck.blade.php),
+    convertido a vector de Android con los mismos colores. Viewport 160x80.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="80dp"
+    android:viewportWidth="160"
+    android:viewportHeight="80">
+
+    <!-- Líneas de velocidad -->
+    <path android:pathData="M2,28H12M0,38H8M3,46H11"
+        android:strokeColor="@color/stone_300" android:strokeWidth="2" android:strokeLineCap="round" />
+
+    <!-- Carretera -->
+    <path android:pathData="M0,70H160" android:strokeColor="@color/stone_300" android:strokeWidth="1.5" />
+    <path android:pathData="M1,75H9M19,75H27M37,75H45M55,75H63M73,75H81M91,75H99M109,75H117M127,75H135M145,75H153"
+        android:strokeColor="@color/stone_300" android:strokeWidth="1.5" android:strokeLineCap="round" />
+
+    <!-- Humo del escape -->
+    <path android:pathData="M8,56a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" android:fillColor="@color/stone_300" />
+    <path android:pathData="M3,52a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" android:fillColor="@color/stone_300" android:fillAlpha="0.6" />
+
+    <!-- Tolva trasera y contenedor -->
+    <path android:pathData="M22,22L14,28V56H22Z" android:fillColor="@color/brand_700" />
+    <path android:pathData="M27,18H97A5,5 0 0,1 102,23V51A5,5 0 0,1 97,56H27A5,5 0 0,1 22,51V23A5,5 0 0,1 27,18Z"
+        android:fillColor="@color/brand_600" />
+    <path android:pathData="M34,22V52M90,22V52" android:strokeColor="@color/brand_500" android:strokeWidth="1.5" />
+
+    <!-- Símbolo de reciclaje (Lucide recycle) -->
+    <group android:translateX="51" android:translateY="26" android:scaleX="0.9167" android:scaleY="0.9167">
+        <path
+            android:pathData="M7,19H4.815a1.83,1.83 0 0,1 -1.57,-0.881 1.785,1.785 0 0,1 -0.004,-1.784L7.196,9.5M11,19h8.203a1.83,1.83 0 0,0 1.556,-0.89 1.784,1.784 0 0,0 0,-1.775l-1.226,-2.12M14,16l-3,3 3,3M8.293,13.596L7.196,9.5 3.1,10.598M9.344,5.811l1.093,-1.892A1.83,1.83 0 0,1 11.985,3a1.784,1.784 0 0,1 1.546,0.888l3.943,6.843M13.378,9.633l4.096,1.098 1.097,-4.096"
+            android:fillColor="#00000000"
+            android:strokeColor="@color/white"
+            android:strokeWidth="2.25"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+
+    <!-- Cabina, ventana y faro -->
+    <path android:pathData="M104,30H124Q128,30 130,34L136,44Q137,46 137,48V56H104Z" android:fillColor="@color/brand_500" />
+    <path android:pathData="M109,34H122Q124,34 125,36L129.5,44H109Z" android:fillColor="@color/sky_100" />
+    <path android:pathData="M134,48H136A1,1 0 0,1 137,49V50A1,1 0 0,1 136,51H134A1,1 0 0,1 133,50V49A1,1 0 0,1 134,48Z"
+        android:fillColor="@color/amber_300" />
+
+    <!-- Chasis y parachoques -->
+    <path android:pathData="M14,55H136A1,1 0 0,1 137,56V58A1,1 0 0,1 136,59H14A1,1 0 0,1 13,58V56A1,1 0 0,1 14,55Z"
+        android:fillColor="@color/stone_700" />
+    <path android:pathData="M135,54H138A1,1 0 0,1 139,55V58A1,1 0 0,1 138,59H135A1,1 0 0,1 134,58V55A1,1 0 0,1 135,54Z"
+        android:fillColor="@color/stone_500" />
+
+    <!-- Ruedas -->
+    <path android:pathData="M29,61a9,9 0 1,0 18,0a9,9 0 1,0 -18,0M109,61a9,9 0 1,0 18,0a9,9 0 1,0 -18,0"
+        android:fillColor="@color/stone_800" />
+    <path android:pathData="M33.5,61a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0M113.5,61a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0"
+        android:fillColor="@color/stone_300" />
+    <path android:pathData="M33.5,61H42.5M38,56.5V65.5M113.5,61H122.5M118,56.5V65.5"
+        android:strokeColor="@color/stone_500" android:strokeWidth="1.5" />
+</vector>

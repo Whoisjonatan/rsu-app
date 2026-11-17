@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Paleta del sistema web (resources/css/app.css de C:\laragon\www\rsu):
+    verde bosque institucional (brand_600 = #173f35) y crema (cream_100 = #F3EFE6).
+    Los grises son la escala "stone" de Tailwind que usa el panel.
+-->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_50">#EEF4F1</color>
+    <color name="brand_100">#D7E7E0</color>
+    <color name="brand_200">#B1CFC3</color>
+    <color name="brand_300">#85B2A1</color>
+    <color name="brand_400">#5A907D</color>
+    <color name="brand_500">#2E6B59</color>
+    <color name="brand_600">#173F35</color>
+    <color name="brand_700">#123429</color>
+    <color name="brand_800">#0E2A22</color>
+    <color name="brand_900">#0A201A</color>
+
+    <color name="cream_50">#FAF8F3</color>
+    <color name="cream_100">#F3EFE6</color>
+    <color name="cream_200">#E6DFD0</color>
+    <color name="cream_300">#D4C9B3</color>
+
+    <color name="stone_50">#FAFAF9</color>
+    <color name="stone_100">#F5F5F4</color>
+    <color name="stone_200">#E7E5E4</color>
+    <color name="stone_300">#D6D3D1</color>
+    <color name="stone_400">#A8A29E</color>
+    <color name="stone_500">#78716C</color>
+    <color name="stone_600">#57534E</color>
+    <color name="stone_700">#44403C</color>
+    <color name="stone_800">#292524</color>
+    <color name="stone_900">#1C1917</color>
+
+    <color name="red_50">#FEF2F2</color>
+    <color name="red_200">#FECACA</color>
+    <color name="red_600">#DC2626</color>
+    <color name="red_700">#B91C1C</color>
+
+    <!-- Estados del seguimiento GPS (verde = registrando, ámbar = detenido / sin conexión). -->
+    <color name="green_50">#F0FDF4</color>
+    <color name="green_600">#16A34A</color>
+    <color name="green_700">#15803D</color>
+    <color name="amber_500">#F59E0B</color>
+
+    <color name="sky_100">#E0F2FE</color>
+    <color name="amber_300">#FCD34D</color>
+
+    <!-- Badges de estado (x-badge del panel): azul = finalizado, ámbar = reprogramada. -->
+    <color name="blue_50">#EFF6FF</color>
+    <color name="blue_700">#1D4ED8</color>
+    <color name="amber_50">#FFFBEB</color>
+    <color name="amber_700">#B45309</color>
+</resources>

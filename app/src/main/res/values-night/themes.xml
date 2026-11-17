@@ -1,0 +1,6 @@
+<resources>
+    <!--
+        Sin modo oscuro, igual que el panel web: el tema base (values/themes.xml)
+        se usa también de noche. Este archivo queda vacío a propósito.
+    -->
+</resources>

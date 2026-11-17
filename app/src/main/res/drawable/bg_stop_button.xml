@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Botón rojo de detener el recorrido, en la cabecera. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/red_200">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/red_600" />
+            <stroke android:width="2dp" android:color="#33FFFFFF" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</ripple>

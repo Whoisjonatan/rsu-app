@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono y texto de la navegación inferior: verde la pestaña activa. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/brand_600" android:state_checked="true" />
+    <item android:color="@color/stone_400" />
+</selector>

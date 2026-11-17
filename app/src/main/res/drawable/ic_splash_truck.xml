@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GENERADO desde ic_truck_animated.xml: pantalla de carga de Android 12+.
+     Mismo camión y animaciones, centrado en el lienzo de 288dp del sistema. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="288dp"
+            android:height="288dp"
+            android:viewportWidth="288"
+            android:viewportHeight="288">
+            <!-- Camión de 160x80 centrado en 288x288 -->
+            <group android:translateX="64" android:translateY="104">
+                <!-- Recorta la escena a 160x80, como el original -->
+                <clip-path android:pathData="M0,0H160V80H0Z" />
+    
+                <!-- Líneas de velocidad detrás del camión -->
+                <group android:name="speed1">
+                    <path android:name="speed1_line" android:pathData="M2,28H12"
+                        android:strokeColor="@color/stone_300" android:strokeWidth="2" android:strokeLineCap="round" android:strokeAlpha="0" />
+                </group>
+                <group android:name="speed2">
+                    <path android:name="speed2_line" android:pathData="M0,38H8"
+                        android:strokeColor="@color/stone_300" android:strokeWidth="2" android:strokeLineCap="round" android:strokeAlpha="0" />
+                </group>
+                <group android:name="speed3">
+                    <path android:name="speed3_line" android:pathData="M3,46H11"
+                        android:strokeColor="@color/stone_300" android:strokeWidth="2" android:strokeLineCap="round" android:strokeAlpha="0" />
+                </group>
+    
+                <!-- Carretera: línea fija y franjas que corren (patrón de 18: 10 de franja y 8 de espacio) -->
+                <path android:pathData="M0,70H160" android:strokeColor="@color/stone_300" android:strokeWidth="1.5" />
+                <group android:name="road">
+                    <path
+                        android:pathData="M0,75H10M18,75H28M36,75H46M54,75H64M72,75H82M90,75H100M108,75H118M126,75H136M144,75H154M162,75H172M180,75H190"
+                        android:strokeColor="@color/stone_300" android:strokeWidth="1.5" android:strokeLineCap="round" />
+                </group>
+    
+                <!-- Todo lo que avanza y retrocede -->
+                <group android:name="drive">
+    
+                    <!-- Humo del escape -->
+                    <group android:name="puff1" android:pivotX="11" android:pivotY="56"
+                        android:scaleX="0.4" android:scaleY="0.4">
+                        <path android:name="puff1_circle" android:pathData="M8,56a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"
+                            android:fillColor="@color/stone_300" android:fillAlpha="0.8" />
+                    </group>
+                    <group android:name="puff2" android:pivotX="11" android:pivotY="56"
+                        android:scaleX="0.4" android:scaleY="0.4">
+                        <path android:name="puff2_circle" android:pathData="M8,56a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"
+                            android:fillColor="@color/stone_300" android:fillAlpha="0" />
+                    </group>
+    
+                    <!-- Carrocería (rebota) -->
+                    <group android:name="body">
+                        <path android:pathData="M22,22L14,28V56H22Z" android:fillColor="@color/brand_700" />
+                        <path
+                            android:pathData="M27,18H97A5,5 0 0,1 102,23V51A5,5 0 0,1 97,56H27A5,5 0 0,1 22,51V23A5,5 0 0,1 27,18Z"
+                            android:fillColor="@color/brand_600" />
+                        <path android:pathData="M34,22V52M90,22V52" android:strokeColor="@color/brand_500"
+                            android:strokeWidth="1.5" />
+    
+                        <!-- Símbolo de reciclaje (Lucide recycle) -->
+                        <group android:translateX="51" android:translateY="26" android:scaleX="0.9167"
+                            android:scaleY="0.9167">
+                            <path
+                                android:pathData="M7,19H4.815a1.83,1.83 0 0,1 -1.57,-0.881 1.785,1.785 0 0,1 -0.004,-1.784L7.196,9.5M11,19h8.203a1.83,1.83 0 0,0 1.556,-0.89 1.784,1.784 0 0,0 0,-1.775l-1.226,-2.12M14,16l-3,3 3,3M8.293,13.596L7.196,9.5 3.1,10.598M9.344,5.811l1.093,-1.892A1.83,1.83 0 0,1 11.985,3a1.784,1.784 0 0,1 1.546,0.888l3.943,6.843M13.378,9.633l4.096,1.098 1.097,-4.096"
+                                android:fillColor="#00000000"
+                                android:strokeColor="@color/white"
+                                android:strokeWidth="2.25"
+                                android:strokeLineCap="round"
+                                android:strokeLineJoin="round" />
+                        </group>
+    
+                        <!-- Cabina, ventana y faro -->
+                        <path android:pathData="M104,30H124Q128,30 130,34L136,44Q137,46 137,48V56H104Z"
+                            android:fillColor="@color/brand_500" />
+                        <path android:pathData="M109,34H122Q124,34 125,36L129.5,44H109Z" android:fillColor="@color/sky_100" />
+                        <path
+                            android:pathData="M134,48H136A1,1 0 0,1 137,49V50A1,1 0 0,1 136,51H134A1,1 0 0,1 133,50V49A1,1 0 0,1 134,48Z"
+                            android:fillColor="@color/amber_300" />
+    
+                        <!-- Chasis y parachoques -->
+                        <path
+                            android:pathData="M14,55H136A1,1 0 0,1 137,56V58A1,1 0 0,1 136,59H14A1,1 0 0,1 13,58V56A1,1 0 0,1 14,55Z"
+                            android:fillColor="@color/stone_700" />
+                        <path
+                            android:pathData="M135,54H138A1,1 0 0,1 139,55V58A1,1 0 0,1 138,59H135A1,1 0 0,1 134,58V55A1,1 0 0,1 135,54Z"
+                            android:fillColor="@color/stone_500" />
+                    </group>
+    
+                    <!-- Ruedas (giran sobre su centro) -->
+                    <group android:name="wheel_back" android:pivotX="38" android:pivotY="61">
+                        <path android:pathData="M29,61a9,9 0 1,0 18,0a9,9 0 1,0 -18,0" android:fillColor="@color/stone_800" />
+                        <path android:pathData="M33.5,61a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0" android:fillColor="@color/stone_300" />
+                        <path android:pathData="M33.5,61H42.5M38,56.5V65.5" android:strokeColor="@color/stone_500"
+                            android:strokeWidth="1.5" />
+                    </group>
+                    <group android:name="wheel_front" android:pivotX="118" android:pivotY="61">
+                        <path android:pathData="M109,61a9,9 0 1,0 18,0a9,9 0 1,0 -18,0" android:fillColor="@color/stone_800" />
+                        <path android:pathData="M113.5,61a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0" android:fillColor="@color/stone_300" />
+                        <path android:pathData="M113.5,61H122.5M118,56.5V65.5" android:strokeColor="@color/stone_500"
+                            android:strokeWidth="1.5" />
+                    </group>
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <!-- truck-spin: 0.6 s, lineal, sin fin -->
+    <target android:name="wheel_back">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="rotation" android:valueFrom="0" android:valueTo="360"
+                android:duration="600" android:repeatCount="infinite" android:interpolator="@android:anim/linear_interpolator" />
+        </aapt:attr>
+    </target>
+    <target android:name="wheel_front">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="rotation" android:valueFrom="0" android:valueTo="360"
+                android:duration="600" android:repeatCount="infinite" android:interpolator="@android:anim/linear_interpolator" />
+        </aapt:attr>
+    </target>
+
+    <!-- truck-bob: sube 1.2 px a mitad de ciclo (0.4 s, ida y vuelta) -->
+    <target android:name="body">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateY" android:valueFrom="0" android:valueTo="-1.2"
+                android:duration="200" android:repeatCount="infinite" android:repeatMode="reverse"
+                android:interpolator="@android:anim/accelerate_decelerate_interpolator" />
+        </aapt:attr>
+    </target>
+
+    <!-- truck-drive: avanza 8 px y vuelve (3 s, ida y vuelta) -->
+    <target android:name="drive">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateX" android:valueFrom="0" android:valueTo="8"
+                android:duration="1500" android:repeatCount="infinite" android:repeatMode="reverse"
+                android:interpolator="@android:anim/accelerate_decelerate_interpolator" />
+        </aapt:attr>
+    </target>
+
+    <!-- truck-road: las franjas corren un patrón completo (18) hacia atrás -->
+    <target android:name="road">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateX" android:valueFrom="0" android:valueTo="-18"
+                android:duration="350" android:repeatCount="infinite" android:interpolator="@android:anim/linear_interpolator" />
+        </aapt:attr>
+    </target>
+
+    <!-- truck-puff: se aleja hacia atrás y arriba, crece de 0.4 a 1.5 y se desvanece -->
+    <target android:name="puff1">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="translateX" android:valueFrom="0" android:valueTo="-14"
+                    android:duration="900" android:repeatCount="infinite" android:interpolator="@android:anim/decelerate_interpolator" />
+                <objectAnimator android:propertyName="translateY" android:valueFrom="0" android:valueTo="-8"
+                    android:duration="900" android:repeatCount="infinite" android:interpolator="@android:anim/decelerate_interpolator" />
+                <objectAnimator android:propertyName="scaleX" android:valueFrom="0.4" android:valueTo="1.5"
+                    android:duration="900" android:repeatCount="infinite" android:interpolator="@android:anim/decelerate_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:valueFrom="0.4" android:valueTo="1.5"
+                    android:duration="900" android:repeatCount="infinite" android:interpolator="@android:anim/decelerate_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="puff1_circle">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0.8" android:valueTo="0"
+                android:duration="900" android:repeatCount="infinite" android:interpolator="@android:anim/decelerate_interpolator" />
+        </aapt:attr>
+    </target>
+
+    <!-- Segunda bocanada desfasada medio ciclo (en la web: animation-delay -0.45s) -->
+    <target android:name="puff2">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="translateX" android:valueFrom="0" android:valueTo="-14"
+                    android:startOffset="450" android:duration="900" android:repeatCount="infinite"
+                    android:interpolator="@android:anim/decelerate_interpolator" />
+                <objectAnimator android:propertyName="translateY" android:valueFrom="0" android:valueTo="-8"
+                    android:startOffset="450" android:duration="900" android:repeatCount="infinite"
+                    android:interpolator="@android:anim/decelerate_interpolator" />
+                <objectAnimator android:propertyName="scaleX" android:valueFrom="0.4" android:valueTo="1.5"
+                    android:startOffset="450" android:duration="900" android:repeatCount="infinite"
+                    android:interpolator="@android:anim/decelerate_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:valueFrom="0.4" android:valueTo="1.5"
+                    android:startOffset="450" android:duration="900" android:repeatCount="infinite"
+                    android:interpolator="@android:anim/decelerate_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="puff2_circle">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="fillAlpha" android:valueFrom="0.8" android:valueTo="0"
+                android:startOffset="450" android:duration="900" android:repeatCount="infinite"
+                android:interpolator="@android:anim/decelerate_interpolator" />
+        </aapt:attr>
+    </target>
+
+    <!-- truck-speed: cada línea va de +6 a -8 px y aparece/desaparece (0.9 s), desfasadas 0.3 s -->
+    <target android:name="speed1">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateX" android:valueFrom="6" android:valueTo="-8"
+                android:duration="900" android:repeatCount="infinite" android:interpolator="@android:anim/linear_interpolator" />
+        </aapt:attr>
+    </target>
+    <target android:name="speed1_line">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:duration="900" android:repeatCount="infinite"
+                android:interpolator="@android:anim/linear_interpolator">
+                <propertyValuesHolder android:propertyName="strokeAlpha">
+                    <keyframe android:fraction="0" android:value="0" />
+                    <keyframe android:fraction="0.4" android:value="1" />
+                    <keyframe android:fraction="1" android:value="0" />
+                </propertyValuesHolder>
+            </objectAnimator>
+        </aapt:attr>
+    </target>
+
+    <target android:name="speed2">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateX" android:valueFrom="6" android:valueTo="-8"
+                android:startOffset="600" android:duration="900" android:repeatCount="infinite"
+                android:interpolator="@android:anim/linear_interpolator" />
+        </aapt:attr>
+    </target>
+    <target android:name="speed2_line">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:startOffset="600" android:duration="900" android:repeatCount="infinite"
+                android:interpolator="@android:anim/linear_interpolator">
+                <propertyValuesHolder android:propertyName="strokeAlpha">
+                    <keyframe android:fraction="0" android:value="0" />
+                    <keyframe android:fraction="0.4" android:value="1" />
+                    <keyframe android:fraction="1" android:value="0" />
+                </propertyValuesHolder>
+            </objectAnimator>
+        </aapt:attr>
+    </target>
+
+    <target android:name="speed3">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:propertyName="translateX" android:valueFrom="6" android:valueTo="-8"
+                android:startOffset="300" android:duration="900" android:repeatCount="infinite"
+                android:interpolator="@android:anim/linear_interpolator" />
+        </aapt:attr>
+    </target>
+    <target android:name="speed3_line">
+        <aapt:attr name="android:animation">
+            <objectAnimator android:startOffset="300" android:duration="900" android:repeatCount="infinite"
+                android:interpolator="@android:anim/linear_interpolator">
+                <propertyValuesHolder android:propertyName="strokeAlpha">
+                    <keyframe android:fraction="0" android:value="0" />
+                    <keyframe android:fraction="0.4" android:value="1" />
+                    <keyframe android:fraction="1" android:value="0" />
+                </propertyValuesHolder>
+            </objectAnimator>
+        </aapt:attr>
+    </target>
+</animated-vector>

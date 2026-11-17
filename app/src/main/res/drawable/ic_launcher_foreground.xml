@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Icono de la app: símbolo de reciclaje (Lucide "recycle", el mismo que lleva
+    el camión del panel) en crema. Ocupa 54dp dentro de la zona segura de 66dp
+    del icono adaptable de 108dp.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="27" android:translateY="27" android:scaleX="2.25" android:scaleY="2.25">
+        <path
+            android:pathData="M7,19H4.815a1.83,1.83 0 0,1 -1.57,-0.881 1.785,1.785 0 0,1 -0.004,-1.784L7.196,9.5M11,19h8.203a1.83,1.83 0 0,0 1.556,-0.89 1.784,1.784 0 0,0 0,-1.775l-1.226,-2.12M14,16l-3,3 3,3M8.293,13.596L7.196,9.5 3.1,10.598M9.344,5.811l1.093,-1.892A1.83,1.83 0 0,1 11.985,3a1.784,1.784 0 0,1 1.546,0.888l3.943,6.843M13.378,9.633l4.096,1.098 1.097,-4.096"
+            android:fillColor="#00000000"
+            android:strokeColor="@color/cream_100"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
