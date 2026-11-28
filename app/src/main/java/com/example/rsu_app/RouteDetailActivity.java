@@ -28,10 +28,9 @@ import com.example.rsu_app.model.pathPoint;
 import com.example.rsu_app.model.trackingResponse;
 import com.example.rsu_app.model.trackingRoute;
 import com.example.rsu_app.util.sessionManager;
+import com.example.rsu_app.util.maps;
 import com.example.rsu_app.util.ui;
 
-import org.osmdroid.config.Configuration;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
 import org.osmdroid.util.BoundingBox;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.CustomZoomButtonsController;
@@ -78,8 +77,7 @@ public class RouteDetailActivity extends AppCompatActivity {
             return;
         }
 
-        Configuration.getInstance().load(this, getSharedPreferences("osmdroid", MODE_PRIVATE));
-        Configuration.getInstance().setUserAgentValue(getPackageName());
+        maps.init(this);
 
         setContentView(R.layout.activity_route_detail);
         applyInsets();
@@ -248,7 +246,7 @@ public class RouteDetailActivity extends AppCompatActivity {
     @SuppressLint("ClickableViewAccessibility")
     private void setupMap() {
         map = findViewById(R.id.map);
-        map.setTileSource(TileSourceFactory.MAPNIK);
+        map.setTileSource(maps.OSM);
         map.setMultiTouchControls(true);
         map.setTilesScaledToDpi(true);
         map.getZoomController().setVisibility(CustomZoomButtonsController.Visibility.NEVER);

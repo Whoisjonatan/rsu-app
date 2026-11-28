@@ -11,7 +11,7 @@ import androidx.core.graphics.ColorUtils;
 import com.example.rsu_app.R;
 
 import org.osmdroid.config.Configuration;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
+import org.osmdroid.tileprovider.tilesource.XYTileSource;
 import org.osmdroid.util.BoundingBox;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.CustomZoomButtonsController;
@@ -31,10 +31,28 @@ public final class maps {
 
     private maps() {}
 
+    /**
+     * Nombre con el que la app se identifica ante los servidores de mapas de
+     * OpenStreetMap. Su política exige uno propio y descriptivo: con el nombre
+     * de paquete (com.example.rsu_app) devuelven 403 "Access blocked".
+     */
+    private static final String USER_AGENT = "RSU-Reciclaje-USAT/1.0 (Android)";
+
+    /**
+     * Mapa estándar de OpenStreetMap. Es lo mismo que TileSourceFactory.MAPNIK,
+     * pero con el servidor actual (sin los subdominios a/b/c, en desuso) y con
+     * otro nombre: osmdroid guarda la caché por nombre de fuente, así no vuelve
+     * a mostrar los mosaicos "Access blocked" que quedaron guardados.
+     */
+    public static final XYTileSource OSM = new XYTileSource(
+            "OSM-RSU", 0, 19, 256, ".png",
+            new String[] {"https://tile.openstreetmap.org/"},
+            "© OpenStreetMap contributors");
+
     /** Identificarse ante OpenStreetMap; llamar antes de setContentView. */
     public static void init(Context ctx) {
         Configuration.getInstance().load(ctx, ctx.getSharedPreferences("osmdroid", Context.MODE_PRIVATE));
-        Configuration.getInstance().setUserAgentValue(ctx.getPackageName());
+        Configuration.getInstance().setUserAgentValue(USER_AGENT);
     }
 
     /**
@@ -43,7 +61,7 @@ public final class maps {
      */
     @SuppressLint("ClickableViewAccessibility")
     public static void setup(MapView map, boolean insideScroll) {
-        map.setTileSource(TileSourceFactory.MAPNIK);
+        map.setTileSource(OSM);
         map.setMultiTouchControls(true);
         map.setTilesScaledToDpi(true);
         map.getZoomController().setVisibility(CustomZoomButtonsController.Visibility.NEVER);

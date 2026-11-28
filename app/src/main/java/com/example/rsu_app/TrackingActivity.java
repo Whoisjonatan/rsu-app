@@ -38,11 +38,10 @@ import com.example.rsu_app.model.trackingRoute;
 import com.example.rsu_app.tracking.TrackingService;
 import com.example.rsu_app.tracking.TrackingStore;
 import com.example.rsu_app.util.dialogs;
+import com.example.rsu_app.util.maps;
 import com.example.rsu_app.util.sessionManager;
 import com.example.rsu_app.util.ui;
 
-import org.osmdroid.config.Configuration;
-import org.osmdroid.tileprovider.tilesource.TileSourceFactory;
 import org.osmdroid.util.GeoPoint;
 import org.osmdroid.views.CustomZoomButtonsController;
 import org.osmdroid.views.MapView;
@@ -119,9 +118,8 @@ public class TrackingActivity extends AppCompatActivity implements TrackingStore
             return;
         }
 
-        // osmdroid: identificarse ante los servidores de OpenStreetMap y guardar caché de mosaicos.
-        Configuration.getInstance().load(this, getSharedPreferences("osmdroid", MODE_PRIVATE));
-        Configuration.getInstance().setUserAgentValue(getPackageName());
+        // osmdroid: identificarse ante OpenStreetMap y guardar caché de mosaicos.
+        maps.init(this);
 
         setContentView(R.layout.activity_tracking);
         applyInsets();
@@ -299,7 +297,7 @@ public class TrackingActivity extends AppCompatActivity implements TrackingStore
     @SuppressLint("ClickableViewAccessibility")
     private void setupMap() {
         map = findViewById(R.id.map);
-        map.setTileSource(TileSourceFactory.MAPNIK);
+        map.setTileSource(maps.OSM);
         map.setMultiTouchControls(true);
         map.getZoomController().setVisibility(CustomZoomButtonsController.Visibility.NEVER);
         map.setMinZoomLevel(5.0);
